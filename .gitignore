@@ -1,0 +1,14 @@
+# MkDocs 构建产物
+site/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# WorkBuddy 本地记忆（项目级，不上传）
+.workbuddy/
